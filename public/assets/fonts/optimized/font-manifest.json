@@ -1,0 +1,27 @@
+{
+  "totalBytes": 68928,
+  "fonts": {
+    "bentonsans-extracomp-black.otf": {
+      "path": "/assets/fonts/bentonsans-extracomp-black.otf",
+      "format": "otf",
+      "sizeBytes": 26052,
+      "usedBy": [
+        "HTML CSS @font-face",
+        "Three.js opentype.js 3D geometry"
+      ],
+      "woff2Converted": false,
+      "reason": "fontTools not installed and .otf required by opentype.js; combined size is 71 KB"
+    },
+    "Tungsten-Semibold.otf": {
+      "path": "/assets/fonts/Tungsten-Semibold.otf",
+      "format": "otf",
+      "sizeBytes": 42876,
+      "usedBy": [
+        "HTML CSS @font-face",
+        "Three.js opentype.js 3D geometry"
+      ],
+      "woff2Converted": false,
+      "reason": "fontTools not installed and .otf required by opentype.js; combined size is 71 KB"
+    }
+  }
+}

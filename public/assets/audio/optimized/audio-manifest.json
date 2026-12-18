@@ -1,0 +1,86 @@
+{
+  "totalOriginalBytes": 1683925,
+  "totalOptimizedBytes": 953999,
+  "audio": {
+    "marvel-theme.mp3": {
+      "originalPath": "/assets/audio/marvel-theme.mp3",
+      "optimizedPath": "/assets/audio/optimized/marvel-theme.mp3",
+      "targetBitrate": "128k",
+      "originalBytes": 910452,
+      "optimizedBytes": 606919,
+      "savingsPercent": 33.3
+    },
+    "bass-rumble.mp3": {
+      "originalPath": "/assets/audio/bass-rumble.mp3",
+      "optimizedPath": "/assets/audio/optimized/bass-rumble.mp3",
+      "targetBitrate": "112k",
+      "originalBytes": 205056,
+      "optimizedBytes": 90428,
+      "savingsPercent": 55.9
+    },
+    "camera-whoosh.mp3": {
+      "originalPath": "/assets/audio/camera-whoosh.mp3",
+      "optimizedPath": "/assets/audio/optimized/camera-whoosh.mp3",
+      "targetBitrate": "112k",
+      "originalBytes": 98638,
+      "optimizedBytes": 43929,
+      "savingsPercent": 55.5
+    },
+    "coffee-impact.mp3": {
+      "originalPath": "/assets/audio/coffee-impact.mp3",
+      "optimizedPath": "/assets/audio/optimized/coffee-impact.mp3",
+      "targetBitrate": "96k",
+      "originalBytes": 11040,
+      "optimizedBytes": 7532,
+      "savingsPercent": 31.8
+    },
+    "comic-flip.mp3": {
+      "originalPath": "/assets/audio/comic-flip.mp3",
+      "optimizedPath": "/assets/audio/optimized/comic-flip.mp3",
+      "targetBitrate": "112k",
+      "originalBytes": 83591,
+      "optimizedBytes": 37346,
+      "savingsPercent": 55.3
+    },
+    "electric-zap.mp3": {
+      "originalPath": "/assets/audio/electric-zap.mp3",
+      "optimizedPath": "/assets/audio/optimized/electric-zap.mp3",
+      "targetBitrate": "96k",
+      "originalBytes": 25077,
+      "optimizedBytes": 10075,
+      "savingsPercent": 59.8
+    },
+    "key-impact.mp3": {
+      "originalPath": "/assets/audio/key-impact.mp3",
+      "optimizedPath": "/assets/audio/optimized/key-impact.mp3",
+      "targetBitrate": "112k",
+      "originalBytes": 154644,
+      "optimizedBytes": 68432,
+      "savingsPercent": 55.7
+    },
+    "keyboard.mp3": {
+      "originalPath": "/assets/audio/keyboard.mp3",
+      "optimizedPath": "/assets/audio/optimized/keyboard.mp3",
+      "targetBitrate": "112k",
+      "originalBytes": 89443,
+      "optimizedBytes": 39906,
+      "savingsPercent": 55.4
+    },
+    "metal-reveal.mp3": {
+      "originalPath": "/assets/audio/metal-reveal.mp3",
+      "optimizedPath": "/assets/audio/optimized/metal-reveal.mp3",
+      "targetBitrate": "128k",
+      "originalBytes": 24576,
+      "optimizedBytes": 13100,
+      "savingsPercent": 46.7
+    },
+    "metal-swing.mp3": {
+      "originalPath": "/assets/audio/metal-swing.mp3",
+      "optimizedPath": "/assets/audio/optimized/metal-swing.mp3",
+      "targetBitrate": "112k",
+      "originalBytes": 81408,
+      "optimizedBytes": 36332,
+      "savingsPercent": 55.4
+    }
+  }
+}

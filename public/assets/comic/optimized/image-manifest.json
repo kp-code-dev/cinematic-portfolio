@@ -1,0 +1,106 @@
+{
+  "totalOriginalBytes": 65911628,
+  "totalOptimizedBytes": 1689240,
+  "images": {
+    "comic-me.png": {
+      "originalPath": "/assets/comic/comic-me.png",
+      "optimizedPath": "/assets/comic/optimized/comic-me.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 4613311,
+      "optimizedBytes": 54732,
+      "savingsPercent": 98.8
+    },
+    "developer.png": {
+      "originalPath": "/assets/comic/developer.png",
+      "optimizedPath": "/assets/comic/optimized/developer.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 5149031,
+      "optimizedBytes": 79748,
+      "savingsPercent": 98.5
+    },
+    "eyes.png": {
+      "originalPath": "/assets/comic/eyes.png",
+      "optimizedPath": "/assets/comic/optimized/eyes.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 7372400,
+      "optimizedBytes": 160134,
+      "savingsPercent": 97.8
+    },
+    "headphones.png": {
+      "originalPath": "/assets/comic/headphones.png",
+      "optimizedPath": "/assets/comic/optimized/headphones.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 6608092,
+      "optimizedBytes": 139228,
+      "savingsPercent": 97.9
+    },
+    "hands.png": {
+      "originalPath": "/assets/comic/hands.png",
+      "optimizedPath": "/assets/comic/optimized/hands.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 8243228,
+      "optimizedBytes": 265558,
+      "savingsPercent": 96.8
+    },
+    "coffee.png": {
+      "originalPath": "/assets/comic/coffee.png",
+      "optimizedPath": "/assets/comic/optimized/coffee.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 9219161,
+      "optimizedBytes": 341488,
+      "savingsPercent": 96.3
+    },
+    "cables.png": {
+      "originalPath": "/assets/comic/cables.png",
+      "optimizedPath": "/assets/comic/optimized/cables.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 8647249,
+      "optimizedBytes": 290990,
+      "savingsPercent": 96.6
+    },
+    "last-key.png": {
+      "originalPath": "/assets/comic/last-key.png",
+      "optimizedPath": "/assets/comic/optimized/last-key.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 7996293,
+      "optimizedBytes": 211046,
+      "savingsPercent": 97.4
+    },
+    "monitor.png": {
+      "originalPath": "/assets/comic/monitor.png",
+      "optimizedPath": "/assets/comic/optimized/monitor.webp",
+      "originalDimensions": "2720x1530",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 6258225,
+      "optimizedBytes": 74046,
+      "savingsPercent": 98.8
+    },
+    "monitor-bg-frame.png": {
+      "originalPath": "/assets/comic/monitor-bg-frame.png",
+      "optimizedPath": "/assets/comic/optimized/monitor-bg-frame.webp",
+      "originalDimensions": "1600x900",
+      "optimizedDimensions": "1600x900",
+      "hasAlpha": true,
+      "originalBytes": 1804638,
+      "optimizedBytes": 72270,
+      "savingsPercent": 96.0
+    }
+  }
+}

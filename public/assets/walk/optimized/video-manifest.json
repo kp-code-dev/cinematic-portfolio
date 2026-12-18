@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "low": {
+      "path": "/assets/walk/optimized/walk-packed-low.mp4",
+      "codec": "h264",
+      "encodedResolution": "640x480",
+      "sourceEquivalentResolution": "480p",
+      "fps": 24,
+      "duration": 8.0,
+      "sizeBytes": 446915,
+      "layout": "side-by-side (left: RGB, right: grayscale alpha)",
+      "quality": "low"
+    },
+    "medium": {
+      "path": "/assets/walk/optimized/walk-packed-medium.mp4",
+      "codec": "h264",
+      "encodedResolution": "960x720",
+      "sourceEquivalentResolution": "720p",
+      "fps": 24,
+      "duration": 8.0,
+      "sizeBytes": 1098956,
+      "layout": "side-by-side (left: RGB, right: grayscale alpha)",
+      "quality": "medium"
+    },
+    "high": {
+      "path": "/assets/walk/optimized/walk-packed-high.mp4",
+      "codec": "h264",
+      "encodedResolution": "1440x1080",
+      "sourceEquivalentResolution": "1080p",
+      "fps": 24,
+      "duration": 8.0,
+      "sizeBytes": 2442310,
+      "layout": "side-by-side (left: RGB, right: grayscale alpha)",
+      "quality": "high"
+    }
+  },
+  "stills": {
+    "walk-poster.webp": {
+      "path": "/assets/walk/optimized/walk-poster.webp",
+      "dimensions": "720x1080",
+      "sizeBytes": 54912
+    },
+    "walk-final.webp": {
+      "path": "/assets/walk/optimized/walk-final.webp",
+      "dimensions": "720x1080",
+      "sizeBytes": 54912
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "source": {
+    "file": "walk.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "codec": "h264",
+    "duration": 8.0,
+    "sizeBytes": 12411708
+  },
+  "packed": {
+    "file": "walk-packed.mp4",
+    "width": 1440,
+    "height": 1080,
+    "fps": 30,
+    "codec": "h264",
+    "layout": "side-by-side (left: RGB, right: grayscale alpha)",
+    "sizeBytes": 2568588
+  },
+  "preview": {
+    "file": "walk-preview.webm",
+    "width": 720,
+    "height": 1080,
+    "fps": 30,
+    "codec": "vp9",
+    "pixFmt": "yuva420p",
+    "sizeBytes": 2876085
+  },
+  "poster": {
+    "file": "walk-poster.png",
+    "width": 720,
+    "height": 1080,
+    "sizeBytes": 407288
+  }
+}

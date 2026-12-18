@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="marvelBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#E00000"/>
+      <stop offset="100%" stop-color="#580000"/>
+    </radialGradient>
+    <linearGradient id="steelPlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D2D6D5"/>
+      <stop offset="50%" stop-color="#A2A9A8"/>
+      <stop offset="100%" stop-color="#6B7576"/>
+    </linearGradient>
+    <mask id="kpCutout">
+      <rect x="6" y="10" width="52" height="44" fill="#ffffff"/>
+      <text x="32" y="47" text-anchor="middle" fill="#000000" font-family="Impact, Arial Narrow, sans-serif" font-weight="900" font-size="42" letter-spacing="1">KP</text>
+    </mask>
+  </defs>
+  <rect width="64" height="64" rx="9" fill="url(#marvelBg)"/>
+  <rect x="6" y="10" width="52" height="44" fill="url(#steelPlate)" mask="url(#kpCutout)"/>
+</svg>
