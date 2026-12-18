@@ -226,14 +226,19 @@ export class WalkCharacter {
           vec3 videoRgb = texture2D(uTex, vec2(vUv.x * 0.5, vUv.y)).rgb;
           float videoAlpha = smoothstep(0.03, 0.96, texture2D(uTex, vec2(0.5 + vUv.x * 0.5, vUv.y)).r);
 
-          vec3 rgb = mix(videoRgb, posterSample.rgb, uUsePoster);
-          // Subtle highlight-safe midtone/shadow lift without overexposing white T-shirt
-          rgb = rgb + rgb * (1.0 - rgb) * 0.08;
+          vec3 linearPoster = max(posterSample.rgb, vec3(0.0));
+
+          vec3 posterRgb = mix(
+              12.92 * linearPoster,
+              1.055 * pow(linearPoster, vec3(1.0 / 2.4)) - 0.055,
+              step(vec3(0.0031308), linearPoster)
+          );
+
+          vec3 rgb = mix(videoRgb, posterRgb, uUsePoster);
           float alpha = mix(videoAlpha, posterSample.a, uUsePoster) * uOpacity;
 
           if (alpha < 0.01) discard;
           gl_FragColor = vec4(rgb, alpha);
-          #include <colorspace_fragment>
         }
       `,
     });
@@ -304,7 +309,7 @@ export class WalkCharacter {
     this.visibleWidthAtZ = Math.min(rawW, this.visibleHeightAtZ * 2.1);
 
     const isPortrait = camera.aspect < 1.0;
-    const charHeight = this.visibleHeightAtZ * (isPortrait ? 0.56 : 0.90);
+    const charHeight = this.visibleHeightAtZ * (isPortrait ? 0.52 : 0.90);
     this.group.scale.set(charHeight, charHeight, 1);
 
     const bottomY = titleCenter.y - this.visibleHeightAtZ * 0.5;
@@ -325,7 +330,7 @@ export class WalkCharacter {
 
     const span = Math.max(0.001, endNormalizedX - startNormalizedX);
     const progress = Math.max(0, Math.min(1.05, (nx - startNormalizedX) / span));
-    const endTarget = this._isPortrait ? 0.12 : 0.176;
+    const endTarget = this._isPortrait ? 0.16 : 0.176;
     const normOffset = THREE.MathUtils.lerp(-0.56, endTarget, progress);
 
     return this._centerX + normOffset * this.visibleWidthAtZ;

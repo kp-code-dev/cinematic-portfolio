@@ -3706,6 +3706,23 @@ html[data-quality='low'] .scan-line {
   }
 }
 
+/* Tablet portrait & small laptop nav/hero fit (768px - 1024px) */
+@media (max-width: 1024px) and (min-width: 768px) {
+  .desktop-nav {
+    gap: 12px;
+  }
+  .nav-link {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+  }
+  .nav-logo-slot {
+    width: 120px;
+  }
+  .hero-content {
+    max-width: min(50vw, 480px);
+  }
+}
+
 /* Mobile landscape with limited height */
 @media (max-height: 520px) and (orientation: landscape) {
   :root {

@@ -947,12 +947,12 @@ export class TitleScene {
     // Left-aligned 2-line FULL STACK / DEVELOPER heading
     if (this.jobTitleGroup) {
       const jobW = this.jobTitleGroup.userData.width || 8;
-      const maxJobW = isPortrait ? visW * 0.86 : visW * 0.44;
+      const maxJobW = isPortrait ? visW * 0.84 : visW * 0.44;
       const jobScale = Math.min(1.0, maxJobW / jobW);
       this.jobTitleGroup.scale.setScalar(jobScale);
       this.jobTitleGroup.position.set(
         this.titleCenter.x - visW * 0.5 + padX,
-        this.titleCenter.y + (isPortrait ? visH * 0.18 : visH * 0.06),
+        this.titleCenter.y + (isPortrait ? visH * 0.22 : visH * 0.06),
         0
       );
     }
